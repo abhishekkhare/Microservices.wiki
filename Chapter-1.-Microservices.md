@@ -1,0 +1,6 @@
+* Microservices are small, autonomous services that work together.
+* Cohesion — the drive to have related code grouped together. “Gather together those things that change for the same reason, and separate those things that change for different reasons.”
+* When it comes to how small is small enough, I like to think in these terms: the smaller the service, the more you maximize the benefits and downsides of microservice architecture. As you get smaller, the benefits around interdependence increase. But so too does some of the complexity that emerges from having more and more moving parts
+* All communication between the services themselves are via network calls, to enforce separation between the services and avoid the perils of tight coupling.
+* These services need to be able to change independently of each other, and be deployed by themselves without requiring consumers to change. We need to think about what our services should expose, and what they should allow to be hidden. If there is too much sharing, our consuming services become coupled to our internal representations. This decreases our autonomy, as it requires additional coordination with consumers when making changes.
+* 
